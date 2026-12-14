@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-labelledby="calculator-title">
+      <h1 id="calculator-title">Калькулятор</h1>
+
+      <form id="calculator-form">
+        <div class="fields">
+          <label>
+            Первое число
+            <input id="first-number" name="a" type="number" step="any" required />
+          </label>
+
+          <label>
+            Второе число
+            <input id="second-number" name="b" type="number" step="any" required />
+          </label>
+        </div>
+
+        <div class="operations" aria-label="Операции">
+          <button type="button" data-operation="add" aria-label="Сложить">+</button>
+          <button type="button" data-operation="subtract" aria-label="Вычесть">−</button>
+          <button type="button" data-operation="multiply" aria-label="Умножить">×</button>
+          <button type="button" data-operation="divide" aria-label="Разделить">÷</button>
+        </div>
+
+        <output id="result" aria-live="polite">Результат: —</output>
+      </form>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -27,7 +27,7 @@ jobs:
           pip install pytest httpx
 
       - name: Проверка, что приложение импортируется
-        run: python -c "from app.main import app; print('OK:', app.title)"
+        run: python -c "from app.backend import app; print('OK:', app.title)"
 
       - name: Запуск тестов (если есть папка tests)
         run: |
